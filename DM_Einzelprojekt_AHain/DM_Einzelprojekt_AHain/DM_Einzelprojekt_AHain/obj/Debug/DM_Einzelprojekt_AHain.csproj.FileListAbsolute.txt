@@ -1,0 +1,8 @@
+C:\Users\sebis\OneDrive - Private Berufsakademie für Aus- und Weiterbildung Passau gGmbH\Schule\C-ScharfC#\ProjektDownloadManager\DM_Einzelprojekt_AHain\DM_Einzelprojekt_AHain\bin\Debug\DM_Einzelprojekt_AHain.exe.config
+C:\Users\sebis\OneDrive - Private Berufsakademie für Aus- und Weiterbildung Passau gGmbH\Schule\C-ScharfC#\ProjektDownloadManager\DM_Einzelprojekt_AHain\DM_Einzelprojekt_AHain\bin\Debug\DM_Einzelprojekt_AHain.exe
+C:\Users\sebis\OneDrive - Private Berufsakademie für Aus- und Weiterbildung Passau gGmbH\Schule\C-ScharfC#\ProjektDownloadManager\DM_Einzelprojekt_AHain\DM_Einzelprojekt_AHain\bin\Debug\DM_Einzelprojekt_AHain.pdb
+C:\Users\sebis\OneDrive - Private Berufsakademie für Aus- und Weiterbildung Passau gGmbH\Schule\C-ScharfC#\ProjektDownloadManager\DM_Einzelprojekt_AHain\DM_Einzelprojekt_AHain\obj\Debug\DM_Einzelprojekt_AHain.csproj.AssemblyReference.cache
+C:\Users\sebis\OneDrive - Private Berufsakademie für Aus- und Weiterbildung Passau gGmbH\Schule\C-ScharfC#\ProjektDownloadManager\DM_Einzelprojekt_AHain\DM_Einzelprojekt_AHain\obj\Debug\DM_Einzelprojekt_AHain.csproj.CoreCompileInputs.cache
+C:\Users\sebis\OneDrive - Private Berufsakademie für Aus- und Weiterbildung Passau gGmbH\Schule\C-ScharfC#\ProjektDownloadManager\DM_Einzelprojekt_AHain\DM_Einzelprojekt_AHain\obj\Debug\DM_Einzelprojekt_AHain.exe
+C:\Users\sebis\OneDrive - Private Berufsakademie für Aus- und Weiterbildung Passau gGmbH\Schule\C-ScharfC#\ProjektDownloadManager\DM_Einzelprojekt_AHain\DM_Einzelprojekt_AHain\obj\Debug\DM_Einzelprojekt_AHain.pdb
+C:\Users\sebis\OneDrive - Private Berufsakademie für Aus- und Weiterbildung Passau gGmbH\Schule\C-ScharfC#\ProjektDownloadManager\DM_Einzelprojekt_AHain\DM_Einzelprojekt_AHain\obj\Debug\DM_Einzelprojekt_AHain.exe.config
